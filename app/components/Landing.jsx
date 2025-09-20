@@ -7,7 +7,7 @@ const Landing = () => {
     <div className='img  text-center mt-10 flex overflow-x-auto h-[340px]
    lg:h-[400px]  flex-row gap-5 lg:gap-20 items-start justify-start '>
     <div className='scroll-auto overflow-hidden min-w-[80%] lg:min-w-[60%] h-[340px] lg:h-[400px] rounded-2xl p-5 md:p-7 
-    bg-[url("/img-1.png")] flex flex-col justify-between shadow-lg hover:shadow-2xl hover:rounded-2xl transform transition duration-300 ease-in-out hover:scale-102 cursor-pointer'>
+    bg-[url("/Landing.Next.js/img-1.png")] flex flex-col justify-between shadow-lg hover:shadow-2xl hover:rounded-2xl transform transition duration-300 ease-in-out hover:scale-102 cursor-pointer'>
 <div className='flex  '>
     <div className='flex items-center gap-3 mb-3 bg-green-500 w-[50px] px-3 py-1 rounded-full '>
         <Image src="/folded-map.svg" alt="Location" width={30} height={30} />
@@ -32,7 +32,7 @@ const Landing = () => {
 
 
 <div className='scroll-auto overflow-hidden min-w-[100%] lg:min-w-[60%] h-[340px] lg:h-[400px] rounded-2xl p-5 md:p-7 
-    bg-[url("/img-2.png")] flex flex-col justify-between shadow-lg hover:shadow-2xl transform transition duration-300 ease-in-out hover:scale-105 cursor-pointer'>
+    bg-[url("/Landing.Next.js/img-2.png")] flex flex-col justify-between shadow-lg hover:shadow-2xl transform transition duration-300 ease-in-out hover:scale-105 cursor-pointer'>
 <div className='flex  '>
     <div className='flex items-center gap-3 mb-3 bg-green-500 w-[50px] px-3 py-1 rounded-full '>
         <Image src="/folded-map.svg" alt="Location" width={30} height={30} />
